@@ -35,3 +35,11 @@ No program addresses, SDKs or chain functionality are assumed for PercAgent.
 - Interactions: live SOL/USD market pulse, agent creation flow, search overlay, decision memory, positions, fills, equity curves and source research links.
 - Deployment: Next.js static export from `frontend/out` to Cloudflare Pages.
 - Validation: production build, TypeScript, local HTML and media requests, bundle reduced from 122 MB to 15 MB.
+
+## Domains
+
+- `percagent.xyz`, `api.percagent.xyz` and `cdn.percagent.xyz` are attached to the `percagent` Pages project.
+- Cloudflare zone: `ff0455c44da2899034ff3d62b77939f2`.
+- All three use proxied CNAME records to `percagent.pages.dev`.
+- Namecheap registrar nameservers: `carol.ns.cloudflare.com`, `logan.ns.cloudflare.com`.
+- HTTPS redirects are enabled. Registry delegation and certificate validation are pending propagation.
