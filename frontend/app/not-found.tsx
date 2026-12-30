@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound() { return <main className="architecture-page"><div className="container"><div className="architecture-hero"><span className="profile-eyebrow">PERCAGENT / 404</span><h1>Outside the<br />risk envelope.</h1><p>The requested market or agent does not exist.</p><Link href="/" className="profile-back">← RETURN TO ARENA</Link></div></div></main>; }

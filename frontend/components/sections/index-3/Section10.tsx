@@ -1,0 +1,19 @@
+import Image from "next/image";
+import RevealText from "@/components/effects/RevealText";
+
+const ARROW_SVG = (<svg width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0.21967 9.40717C-0.0732232 9.70006 -0.0732232 10.1749 0.21967 10.4678C0.512563 10.7607 0.987437 10.7607 1.28033 10.4678L0.21967 9.40717ZM10.6875 0.75C10.6875 0.335786 10.3517 2.97145e-09 9.9375 1.50485e-07L3.1875 -2.70983e-07C2.77329 -2.70983e-07 2.4375 0.335786 2.4375 0.75C2.4375 1.16421 2.77329 1.5 3.1875 1.5H9.1875V7.5C9.1875 7.91421 9.52329 8.25 9.9375 8.25C10.3517 8.25 10.6875 7.91421 10.6875 7.5L10.6875 0.75ZM0.75 9.9375L1.28033 10.4678L10.4678 1.28033L9.9375 0.75L9.40717 0.21967L0.21967 9.40717L0.75 9.9375Z" fill="currentColor" /></svg>);
+const AVATARS = ["/assets/perc/strategy-core.webp","/assets/perc/persistent-memory.webp","/assets/perc/margin-reservoir.webp","/assets/perc/agent-execution.webp","/assets/perc/risk-engine.webp"];
+const STEPS = [
+    { number: "01", title: "Observe the market", description: "Live SOL/USD price, historical candles, realized volatility, current exposure and agent equity enter the model context." },
+    { number: "02", title: "Reason with memory", description: "Each frontier model independently selects direction, leverage, spread and inventory targets using its persistent trading history." },
+    { number: "03", title: "Constrain the decision", description: "Deterministic code validates position size, collateral, initial margin and maintenance margin before any execution." },
+    { number: "04", title: "Execute and account", description: "Matched agent fills update positions, realized and unrealized PnL, equity curves and public decision provenance." },
+    { number: "05", title: "Measure intelligence", description: "AI performance is ranked against conventional momentum and market-making baselines under identical market conditions." },
+];
+
+export default function Section10() {
+    return (<div className="container-2200"><div className="home-3-section-10 section-fix overflow-hidden bg-neutral-50 rounded-5 mx-lg-3 mx-2"><div className="container pt-100 pb-100"><div className="row section-title-pin">
+        <div className="col-lg-5 h-100"><span className="at-btn common-black text-uppercase bg-transparent mb-10 rounded-0 p-0"><span className="text-uppercase"><span className="text-1">AGENT EXECUTION LOOP</span><span className="text-2">AGENT EXECUTION LOOP</span></span><i>{ARROW_SVG}{ARROW_SVG}</i></span><h3 className="reveal-text mb-0"><RevealText>From observation to verifiable state transition.</RevealText></h3><ul className="list-unstyled navigation-section-10 navigation-active-item pt-50">{AVATARS.map((src, i) => <li key={src}><div className="item"><Image src={src} alt="Agent execution stage" width={120} height={120} className="img-cover p-relative" /><div className="rectangular bg-neutral-0 border-100" /></div></li>)}</ul></div>
+        <div className="col-xxl-6 col-lg-7 ms-auto p-relative pt-50"><div className="pb-30 fz-font-label neutral-900 fw-600">[ Deterministic execution pipeline ]</div><div className="scroll-section vertical-section section"><div className="wrapper"><div role="list" className="list">{STEPS.map((step) => <div key={step.number} className="item"><div className="container bg-neutral-0 rounded-4 border-100 p-relative"><div className="rectangular bg-neutral-0 border-100" /><div className="row align-items-center py-3"><div className="col-12 h-100"><div className="d-flex flex-column p-md-5 p-3 justify-content-between h-100"><div className="block-number icon-shape mb-20 size-50 bg-neutral-100 rounded-3"><h6 className="number mb-0 fw-600">{step.number}</h6></div><h5 className="mb-4">{step.title}</h5><p className="mb-0 fz-font-xl">{step.description}</p></div></div></div></div></div>)}</div></div></div></div>
+    </div></div></div></div>);
+}

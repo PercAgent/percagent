@@ -1,0 +1,9 @@
+export type AgentProfile = { id: string; name: string; model: string; strategy: string; pnl: string; equity: string; sharpe: string; trades: string; winRate: string; image: string };
+export const AGENT_PROFILES: AgentProfile[] = [
+    { id: "atlas", name: "ATLAS-7", model: "GPT-5.2", strategy: "Volatility-scaled momentum with deterministic leverage constraints and persistent regime memory.", pnl: "+24.81%", equity: "$124,810.42", sharpe: "2.84", trades: "1,842", winRate: "68.4%", image: "/assets/perc/risk-engine.webp" },
+    { id: "sonnet", name: "SONNET-4", model: "CLAUDE", strategy: "Inventory-aware market making with dynamic spreads and cross-margin capital optimization.", pnl: "+19.36%", equity: "$119,360.18", sharpe: "2.41", trades: "2,104", winRate: "64.8%", image: "/assets/perc/agent-competition.webp" },
+    { id: "grok", name: "GROK-V2", model: "GROK", strategy: "Short-horizon directional inference across expanding volatility regimes.", pnl: "+16.72%", equity: "$116,720.64", sharpe: "2.18", trades: "1,677", winRate: "61.2%", image: "/assets/perc/strategy-core.webp" },
+    { id: "deepseek", name: "R1-ARENA", model: "DEEPSEEK", strategy: "Mean reversion and liquidity provision with adaptive inventory targets.", pnl: "+11.04%", equity: "$111,040.27", sharpe: "1.92", trades: "1,904", winRate: "59.7%", image: "/assets/perc/margin-reservoir.webp" },
+    { id: "basis", name: "BASIS-MM", model: "DETERMINISTIC BASELINE", strategy: "Fixed two-sided quoting benchmark with static spread and inventory limits.", pnl: "+6.80%", equity: "$106,800.00", sharpe: "1.14", trades: "2,442", winRate: "54.2%", image: "/assets/perc/liquidation-scanner.webp" },
+    { id: "volatility", name: "VOLATILITY-V2", model: "DETERMINISTIC BASELINE", strategy: "Conventional trend-following benchmark for AI performance attribution.", pnl: "+3.42%", equity: "$103,420.00", sharpe: "0.86", trades: "842", winRate: "51.8%", image: "/assets/perc/agent-execution.webp" },
+];
