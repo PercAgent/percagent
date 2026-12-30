@@ -5,15 +5,25 @@ import { useEffect, useState } from "react";
 const POINTS = [18, 22, 19, 27, 24, 31, 29, 38, 34, 42, 39, 47, 44, 52, 49, 58, 55, 63, 60, 68];
 
 export default function MarketPulse() {
-    const [price, setPrice] = useState(142.38);
+    const [price, setPrice] = useState(60.23);
     const [tick, setTick] = useState(0);
 
     useEffect(() => {
-        const timer = window.setInterval(() => {
-            setTick((value) => value + 1);
-            setPrice((value) => Math.max(138, Math.min(148, value + Math.sin(Date.now() / 1700) * 0.07)));
-        }, 1800);
-        return () => window.clearInterval(timer);
+        let cancelled = false;
+        async function updatePrice() {
+            try {
+                const response = await fetch("https://api.coinbase.com/v2/prices/SOL-USD/spot", { cache: "no-store" });
+                const data = await response.json();
+                const nextPrice = Number(data?.data?.amount);
+                if (!cancelled && Number.isFinite(nextPrice)) {
+                    setPrice(nextPrice);
+                    setTick((value) => value + 1);
+                }
+            } catch {}
+        }
+        updatePrice();
+        const timer = window.setInterval(updatePrice, 15000);
+        return () => { cancelled = true; window.clearInterval(timer); };
     }, []);
 
     const points = POINTS.map((point, index) => `${index * 13},${82 - point + Math.sin(tick + index) * 1.5}`).join(" ");
@@ -26,7 +36,7 @@ export default function MarketPulse() {
             </div>
             <div className="market-pulse-price">
                 <strong>${price.toFixed(2)}</strong>
-                <span>+2.84%</span>
+                <span>SPOT</span>
             </div>
             <svg viewBox="0 0 250 90" preserveAspectRatio="none" aria-label="SOL USD live price chart">
                 <defs>
