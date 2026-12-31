@@ -1,5 +1,7 @@
 export default {async fetch(req){
- const path=new URL(req.url).pathname;
+ const u=new URL(req.url);
+ if(u.hostname==='percagent.xyz'){const target=new URL(u.pathname+u.search,'https://percagent.pages.dev');return fetch(new Request(target,req),{cf:{cacheEverything:true,cacheTtl:300}})}
+ const path=u.pathname;
  const json=(data,status=200)=>Response.json(data,{status,headers:{'Access-Control-Allow-Origin':'*','Cache-Control':'no-store'}});
  if(!['GET','HEAD'].includes(req.method))return json({error:'Method not allowed'},405);
  if(path==='/'||path==='/health')return json({service:'percagent-api',ok:true,spot:'/v1/sol-usd'});
