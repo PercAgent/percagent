@@ -10,6 +10,7 @@ import "@/public/assets/css/sticky-cards.css";
 import "@/public/assets/css/percagent.css";
 import "@/public/assets/css/lean.css";
 import "@/public/assets/css/motion.css";
+import "@/public/assets/css/rattle.css";
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 

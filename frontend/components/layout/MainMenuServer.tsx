@@ -18,6 +18,7 @@ export default function MainMenuServer() {
             <li><Link href="/#agents"><LinkSwap label="Agents" /></Link></li>
             <li><Link href="/architecture"><LinkSwap label="Architecture" /></Link></li>
             <li><Link href="/lean"><LinkSwap label="Lean proofs" /></Link></li>
+            <li><Link href="/rattle"><LinkSwap label="Rattle proofs" /></Link></li>
             <li><Link href="/#research"><LinkSwap label="Research" /></Link></li>
         </MainMenuRootList>
     );
