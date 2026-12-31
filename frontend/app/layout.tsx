@@ -8,6 +8,7 @@ import "@/public/assets/css/vendors/spacing.css";
 import "@/public/assets/css/main.css";
 import "@/public/assets/css/sticky-cards.css";
 import "@/public/assets/css/percagent.css";
+import "@/public/assets/css/lean.css";
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 
