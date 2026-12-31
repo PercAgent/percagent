@@ -3,7 +3,6 @@ dist/
 .wrangler/
 .env
 .env.*
-!.env
 *.log
 .DS_Store
 keys/

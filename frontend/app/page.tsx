@@ -12,8 +12,9 @@ import Section10 from "@/components/sections/index-3/Section10";
 import Section11 from "@/components/sections/index-3/Section11";
 import Section12 from "@/components/sections/index-3/Section12";
 import LeanProofSection from "@/components/perc/LeanProofSection";
+import AgentPerspectiveGallery from "@/components/perc/AgentPerspectiveGallery";
 export default function Home_3() {
     return (<><Layout headerStyle={3} footerStyle={3}>
-        <Section1 /><Section2 /><Section3 /><Section4 /><Section5 /><Section6 /><Section7 /><LeanProofSection /><Section8 /><Section9 /><Section10 /><Section11 /><Section12 />
+        <Section1 /><Section2 /><Section3 /><Section4 /><Section5 /><Section6 /><AgentPerspectiveGallery /><Section7 /><LeanProofSection /><Section8 /><Section9 /><Section10 /><Section11 /><Section12 />
     </Layout></>);
 }

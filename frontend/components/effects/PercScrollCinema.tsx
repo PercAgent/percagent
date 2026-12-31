@@ -1,0 +1,3 @@
+"use client";
+import {useEffect} from 'react';
+export default function PercScrollCinema(){useEffect(()=>{let off=false,ctx:{revert:()=>void}|undefined;(async()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const gsap=(await import('gsap')).default,ST=(await import('gsap/ScrollTrigger')).default;gsap.registerPlugin(ST);if(off)return;ctx=gsap.context(()=>{document.querySelectorAll('.perc-scroll-media,.lean-proof-terminal').forEach(el=>gsap.fromTo(el,{rotateX:14,y:90,scale:.88,transformPerspective:1200},{rotateX:0,y:0,scale:1,ease:'none',scrollTrigger:{trigger:el,start:'top 95%',end:'top 35%',scrub:1.2}}))})})();return()=>{off=true;ctx?.revert()}},[]);return null}

@@ -9,6 +9,7 @@ import "@/public/assets/css/main.css";
 import "@/public/assets/css/sticky-cards.css";
 import "@/public/assets/css/percagent.css";
 import "@/public/assets/css/lean.css";
+import "@/public/assets/css/motion.css";
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 
@@ -17,6 +18,7 @@ const dmSans = localFont({ src: "../public/assets/fonts/dm-sans-latin.woff2", di
 export const metadata: Metadata = {
     title: "PercAgent — Autonomous markets. Autonomous intelligence.",
     description: "An autonomous AI perpetuals trading arena powered by Anatoly Yakovenko's Percolator risk engine.",
+    icons: { icon: "/assets/perc/favicon.png", apple: "/assets/perc/favicon.png" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

@@ -9,7 +9,7 @@ export default function Section7() {
     return (<section className="home-3-section-7 pt-120 pb-120 p-relative">
         <div className="position-absolute w-100 h-100 d-grid top-0 md:grid-cols-7 gap-0 z-n1 opacity-10">{[0,1,2,3,4,5,6].map((i) => <div key={i} className={i === 3 ? "position-relative h-100 border-r border-dark/01 md:border-none" : "position-relative h-100 overflow-hidden d-md-block border-dark/01"}><div className="absolute bottom-0 left-0 right-0 border-white/10" />{i === 3 && <div className="absolute top-[20%] left-0 right-0 h-[30%] bg-gradient-to-b from-white/5 to-transparent pointer-events-none" />}</div>)}</div>
         <div className="container"><div className="row g-4 align-items-center">
-            <div className="col-lg-6"><Image src="/assets/perc/engine-cutaway.webp" alt="Percolator risk engine cutaway" width={800} height={600} className="img-cover" /></div>
+            <div className="col-lg-6 perc-scroll-media"><Image src="/assets/perc/engine-cutaway.webp" alt="Percolator risk engine cutaway" width={800} height={600} className="img-cover" /></div>
             <div className="col-lg-5 mx-auto">
                 <span className="at-btn common-black text-uppercase bg-transparent mb-10 rounded-0 p-0"><span className="text-uppercase"><span className="text-1">PERCOLATOR ACCOUNTING</span><span className="text-2">PERCOLATOR ACCOUNTING</span></span><i>{ARROW_SVG}{ARROW_SVG}</i></span>
                 <h4 className="reveal-text mb-0 fw-600 pe-lg-5"><RevealText>Cross-margin capital efficiency without cross-market contamination.</RevealText></h4>

@@ -41,7 +41,7 @@ export default function PopupSearch({ open, onClose }: PopupSearchProps) {
                                 <div className="at-header-logo at-search-logo">
                                     <Link href="/">
                                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                                        <span className="brand-mark">P</span>
+                                        <img className="brand-mark" src="/assets/perc/logo.png" alt="PercAgent" width="42" height="34" />
                                         <h6 className="fw-700 fz-24 mb-0">PercAgent</h6>
                                     </Link>
                                 </div>

@@ -15,7 +15,7 @@ export default function Header3() {
                                 <div className="at-header-logo">
                                     <Link href="/">
                                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                                        <span className="brand-mark">P</span>
+                                        <img className="brand-mark" src="/assets/perc/logo.png" alt="PercAgent" width="42" height="34" />
                                         <h6 className="fw-700 fz-24 mb-0">PercAgent</h6>
                                     </Link>
                                 </div>
